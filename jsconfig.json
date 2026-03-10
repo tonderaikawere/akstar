@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "es2021"],
+    "target": "es2021",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
